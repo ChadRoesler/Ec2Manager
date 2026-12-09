@@ -1,0 +1,973 @@
+{
+  "settings": {
+    "components": {
+      "code": true,
+      "binaries": false
+    },
+    "targetId": "net10.0",
+    "targetDisplayName": ".NETCoreApp,Version=v10.0"
+  },
+  "analysisStartTime": "2026-12-09T21:57:34.1478049Z",
+  "analysisEndTime": "2026-12-09T21:57:37.1180343Z",
+  "privacyModeHelpUrl": "https://go.microsoft.com/fwlink/?linkid=2270980",
+  "stats": {
+    "summary": {
+      "projects": 1,
+      "issues": 5,
+      "incidents": 31,
+      "effort": 31
+    },
+    "charts": {
+      "severity": {
+        "Mandatory": 15,
+        "Optional": 1,
+        "Potential": 15,
+        "Information": 0
+      },
+      "category": {
+        "NuGet": 4,
+        "Project": 1,
+        "Api": 26
+      }
+    }
+  },
+  "projects": [
+    {
+      "path": "Ec2Manager\\Ec2Manager.csproj",
+      "startingProject": true,
+      "issues": 5,
+      "storyPoints": 31,
+      "properties": {
+        "appName": "Ec2Manager",
+        "projectKind": "AspNetCore",
+        "frameworks": [
+          "net8.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 88,
+        "numberOfCodeFiles": 50,
+        "linesTotal": 4102,
+        "linesOfCode": 3470,
+        "totalApiScanned": 15209,
+        "minLinesOfCodeToChange": 26,
+        "maxLinesOfCodeToChange": 26
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "369df68d-9092-4aa5-9eec-41df5a43598e",
+          "ruleId": "NuGet.0002",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.15\n\nRecommendation:\n\nRemove Microsoft.AspNetCore.Authentication.OpenIdConnect, and replace with new package Microsoft.AspNetCore.Authentication.OpenIdConnect 10.0.16",
+              "protected": "Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.15\n\nRecommendation:\n\nRemove Microsoft.AspNetCore.Authentication.OpenIdConnect, and replace with new package Microsoft.AspNetCore.Authentication.OpenIdConnect 10.0.16"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Ec2Manager.csproj",
+            "snippet": "Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.15\n\nRecommendation:\n\nRemove Microsoft.AspNetCore.Authentication.OpenIdConnect, and replace with new package Microsoft.AspNetCore.Authentication.OpenIdConnect 10.0.16",
+            "protectedSnippet": "Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.15\n\nRecommendation:\n\nRemove Microsoft.AspNetCore.Authentication.OpenIdConnect, and replace with new package Microsoft.AspNetCore.Authentication.OpenIdConnect 10.0.16",
+            "label": "Microsoft.AspNetCore.Authentication.OpenIdConnect 8.0.15",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
+              "PackageVersion": "8.0.15",
+              "PackageNewVersion": "10.0.16",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "bbbdd440-906d-46e7-9d20-0165f797caa3",
+          "ruleId": "NuGet.0002",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Logging.Debug, 8.0.1\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging.Debug, and replace with new package Microsoft.Extensions.Logging.Debug 10.0.16",
+              "protected": "Microsoft.Extensions.Logging.Debug, 8.0.1\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging.Debug, and replace with new package Microsoft.Extensions.Logging.Debug 10.0.16"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Ec2Manager.csproj",
+            "snippet": "Microsoft.Extensions.Logging.Debug, 8.0.1\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging.Debug, and replace with new package Microsoft.Extensions.Logging.Debug 10.0.16",
+            "protectedSnippet": "Microsoft.Extensions.Logging.Debug, 8.0.1\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging.Debug, and replace with new package Microsoft.Extensions.Logging.Debug 10.0.16",
+            "label": "Microsoft.Extensions.Logging.Debug 8.0.1",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Logging.Debug",
+              "PackageVersion": "8.0.1",
+              "PackageNewVersion": "10.0.16",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "409c016f-dc7f-4e03-9eab-fb2136e4c1d5",
+          "ruleId": "NuGet.0002",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.VisualStudio.Web.CodeGeneration.Design, 8.0.7\n\nRecommendation:\n\nRemove Microsoft.VisualStudio.Web.CodeGeneration.Design, and replace with new package Microsoft.VisualStudio.Web.CodeGeneration.Design 10.0.3",
+              "protected": "Microsoft.VisualStudio.Web.CodeGeneration.Design, 8.0.7\n\nRecommendation:\n\nRemove Microsoft.VisualStudio.Web.CodeGeneration.Design, and replace with new package Microsoft.VisualStudio.Web.CodeGeneration.Design 10.0.3"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Ec2Manager.csproj",
+            "snippet": "Microsoft.VisualStudio.Web.CodeGeneration.Design, 8.0.7\n\nRecommendation:\n\nRemove Microsoft.VisualStudio.Web.CodeGeneration.Design, and replace with new package Microsoft.VisualStudio.Web.CodeGeneration.Design 10.0.3",
+            "protectedSnippet": "Microsoft.VisualStudio.Web.CodeGeneration.Design, 8.0.7\n\nRecommendation:\n\nRemove Microsoft.VisualStudio.Web.CodeGeneration.Design, and replace with new package Microsoft.VisualStudio.Web.CodeGeneration.Design 10.0.3",
+            "label": "Microsoft.VisualStudio.Web.CodeGeneration.Design 8.0.7",
+            "properties": {
+              "PackageId": "Microsoft.VisualStudio.Web.CodeGeneration.Design",
+              "PackageVersion": "8.0.7",
+              "PackageNewVersion": "10.0.3",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "2e3b91cd-3ed2-4d72-b4fc-bdbace39af9f",
+          "ruleId": "NuGet.0004",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Identity.Web, 3.8.3\n\nRecommendation:\n\nMicrosoft.Identity.Web, 4.18.0",
+              "protected": "Microsoft.Identity.Web, 3.8.3\n\nRecommendation:\n\nMicrosoft.Identity.Web, 4.18.0"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Ec2Manager.csproj",
+            "snippet": "Microsoft.Identity.Web, 3.8.3\n\nRecommendation:\n\nMicrosoft.Identity.Web, 4.18.0",
+            "protectedSnippet": "Microsoft.Identity.Web, 3.8.3\n\nRecommendation:\n\nMicrosoft.Identity.Web, 4.18.0",
+            "label": "Microsoft.Identity.Web 3.8.3",
+            "properties": {
+              "PackageId": "Microsoft.Identity.Web",
+              "PackageVersion": "3.8.3",
+              "PackageNewVersion": "4.18.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "b47c342c-e490-4c5e-8b54-7d5331908567",
+          "ruleId": "Project.0002",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net8.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net8.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Ec2Manager.csproj",
+            "snippet": "Current target framework: net8.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net8.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net8.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        },
+        {
+          "incidentId": "e3db4646-b949-491a-9039-9caf66328a5c",
+          "ruleId": "Api.0001",
+          "description": "Breaking change: DynamicallyAccessedMembers annotation removed from trim-unsafe configuration APIs ",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return Configuration.GetSection(\u0022Ec2Manager:AwsAccounts\u0022).Get\u003CIEnumerable\u003CEc2AwsAccountInfo\u003E\u003E();",
+              "protected": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.Get\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration)"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Workers\\AwsEc2Management.cs",
+            "snippet": "return Configuration.GetSection(\u0022Ec2Manager:AwsAccounts\u0022).Get\u003CIEnumerable\u003CEc2AwsAccountInfo\u003E\u003E();",
+            "protectedSnippet": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.Get\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration)",
+            "label": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.Get\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration)",
+            "properties": {
+              "CharCount": "12098"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/extensions/10.0/dynamically-accessed-members-configuration.md",
+                "isCustom": false
+              }
+            ],
+            "line": 29,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "5c868c33-9044-4886-aab1-005799fac54f",
+          "ruleId": "Api.0001",
+          "description": "Breaking change: DynamicallyAccessedMembers annotation removed from trim-unsafe configuration APIs ",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "IEnumerable\u003CRdsAwsAccountInfo\u003E awsKeys = Configuration.GetSection(\u0022RdsManager:AwsAccounts\u0022).Get\u003CIEnumerable\u003CRdsAwsAccountInfo\u003E\u003E();",
+              "protected": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.Get\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration)"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Workers\\AwsRdsManagement.cs",
+            "snippet": "IEnumerable\u003CRdsAwsAccountInfo\u003E awsKeys = Configuration.GetSection(\u0022RdsManager:AwsAccounts\u0022).Get\u003CIEnumerable\u003CRdsAwsAccountInfo\u003E\u003E();",
+            "protectedSnippet": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.Get\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration)",
+            "label": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.Get\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration)",
+            "properties": {
+              "CharCount": "15494"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/extensions/10.0/dynamically-accessed-members-configuration.md",
+                "isCustom": false
+              }
+            ],
+            "line": 29,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "592a02cf-008d-44db-80d3-af90d9cfb36b",
+          "ruleId": "Api.0001",
+          "description": "Breaking change: DynamicallyAccessedMembers annotation removed from trim-unsafe configuration APIs ",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return Configuration.GetSection(\u0022OidcAuth:ClaimValueAccounts\u0022).Get\u003CIEnumerable\u003CClaimValueAccount\u003E\u003E();",
+              "protected": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.Get\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration)"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Workers\\OpenIdConnectManagement.cs",
+            "snippet": "return Configuration.GetSection(\u0022OidcAuth:ClaimValueAccounts\u0022).Get\u003CIEnumerable\u003CClaimValueAccount\u003E\u003E();",
+            "protectedSnippet": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.Get\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration)",
+            "label": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.Get\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration)",
+            "properties": {
+              "CharCount": "889"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/extensions/10.0/dynamically-accessed-members-configuration.md",
+                "isCustom": false
+              }
+            ],
+            "line": 18,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "9d58237a-068e-423c-8620-2865879f1cc3",
+          "ruleId": "Api.0001",
+          "description": "Breaking change: DynamicallyAccessedMembers annotation removed from trim-unsafe configuration APIs ",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return Configuration.GetSection(\u0022AsgManager:AwsAccounts\u0022).Get\u003CIEnumerable\u003CAsgAwsAccountInfo\u003E\u003E();",
+              "protected": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.Get\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration)"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Workers\\AwsAsgManagement.cs",
+            "snippet": "return Configuration.GetSection(\u0022AsgManager:AwsAccounts\u0022).Get\u003CIEnumerable\u003CAsgAwsAccountInfo\u003E\u003E();",
+            "protectedSnippet": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.Get\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration)",
+            "label": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.Get\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration)",
+            "properties": {
+              "CharCount": "11548"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/extensions/10.0/dynamically-accessed-members-configuration.md",
+                "isCustom": false
+              }
+            ],
+            "line": 26,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "f4de7296-1456-4933-9ff8-1ec80d139cf5",
+          "ruleId": "Api.0001",
+          "description": "Breaking change: DynamicallyAccessedMembers annotation removed from trim-unsafe configuration APIs ",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "claimAccounts =\r\n                    [\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = ec2Accounts, EnableReboot = _configuration.GetValue\u003Cbool\u003E(\u0022Ec2Manager:EnableReboot\u0022) },\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = ec2Accounts, EnableStop = _configuration.GetValue\u003Cbool\u003E(\u0022Ec2Manager:EnableStop\u0022) }\r\n                    ];",
+              "protected": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Controllers\\Ec2ManagerController.cs",
+            "snippet": "claimAccounts =\r\n                    [\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = ec2Accounts, EnableReboot = _configuration.GetValue\u003Cbool\u003E(\u0022Ec2Manager:EnableReboot\u0022) },\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = ec2Accounts, EnableStop = _configuration.GetValue\u003Cbool\u003E(\u0022Ec2Manager:EnableStop\u0022) }\r\n                    ];",
+            "protectedSnippet": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)",
+            "label": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)",
+            "properties": {
+              "CharCount": "6604"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/extensions/10.0/dynamically-accessed-members-configuration.md",
+                "isCustom": false
+              }
+            ],
+            "line": 53,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "fa7356a6-a011-4e5f-91d7-6aaf0220f5ad",
+          "ruleId": "Api.0001",
+          "description": "Breaking change: DynamicallyAccessedMembers annotation removed from trim-unsafe configuration APIs ",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "claimAccounts =\r\n                    [\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = ec2Accounts, EnableReboot = _configuration.GetValue\u003Cbool\u003E(\u0022Ec2Manager:EnableReboot\u0022) },\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = ec2Accounts, EnableStop = _configuration.GetValue\u003Cbool\u003E(\u0022Ec2Manager:EnableStop\u0022) }\r\n                    ];",
+              "protected": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Controllers\\Ec2ManagerController.cs",
+            "snippet": "claimAccounts =\r\n                    [\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = ec2Accounts, EnableReboot = _configuration.GetValue\u003Cbool\u003E(\u0022Ec2Manager:EnableReboot\u0022) },\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = ec2Accounts, EnableStop = _configuration.GetValue\u003Cbool\u003E(\u0022Ec2Manager:EnableStop\u0022) }\r\n                    ];",
+            "protectedSnippet": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)",
+            "label": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)",
+            "properties": {
+              "CharCount": "6604"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/extensions/10.0/dynamically-accessed-members-configuration.md",
+                "isCustom": false
+              }
+            ],
+            "line": 53,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "cb12cd3c-36ed-4a60-a1a2-7d266af49bd6",
+          "ruleId": "Api.0001",
+          "description": "Breaking change: DynamicallyAccessedMembers annotation removed from trim-unsafe configuration APIs ",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var clientAccountManagementClaim = _configuration.GetValue\u003Cstring\u003E(\u0022OidcAuth:ClientAccountManagementClaim\u0022);",
+              "protected": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Controllers\\Ec2ManagerController.cs",
+            "snippet": "var clientAccountManagementClaim = _configuration.GetValue\u003Cstring\u003E(\u0022OidcAuth:ClientAccountManagementClaim\u0022);",
+            "protectedSnippet": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)",
+            "label": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)",
+            "properties": {
+              "CharCount": "6604"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/extensions/10.0/dynamically-accessed-members-configuration.md",
+                "isCustom": false
+              }
+            ],
+            "line": 35,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "0c724a46-659d-4a1f-9894-b68b256a746e",
+          "ruleId": "Api.0001",
+          "description": "Breaking change: DynamicallyAccessedMembers annotation removed from trim-unsafe configuration APIs ",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "claimAccounts =\r\n                    [\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = asgAccounts, EnableReboot = _configuration.GetValue\u003Cbool\u003E(\u0022AsgManager:EnableReboot\u0022) },\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = asgAccounts, EnableStop = _configuration.GetValue\u003Cbool\u003E(\u0022AsgManager:EnableStop\u0022) }\r\n                    ];",
+              "protected": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Controllers\\AsgManagerController.cs",
+            "snippet": "claimAccounts =\r\n                    [\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = asgAccounts, EnableReboot = _configuration.GetValue\u003Cbool\u003E(\u0022AsgManager:EnableReboot\u0022) },\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = asgAccounts, EnableStop = _configuration.GetValue\u003Cbool\u003E(\u0022AsgManager:EnableStop\u0022) }\r\n                    ];",
+            "protectedSnippet": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)",
+            "label": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)",
+            "properties": {
+              "CharCount": "6669"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/extensions/10.0/dynamically-accessed-members-configuration.md",
+                "isCustom": false
+              }
+            ],
+            "line": 52,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "6c03195a-23a3-4b32-a9f6-51d08e91c792",
+          "ruleId": "Api.0001",
+          "description": "Breaking change: DynamicallyAccessedMembers annotation removed from trim-unsafe configuration APIs ",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "claimAccounts =\r\n                    [\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = asgAccounts, EnableReboot = _configuration.GetValue\u003Cbool\u003E(\u0022AsgManager:EnableReboot\u0022) },\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = asgAccounts, EnableStop = _configuration.GetValue\u003Cbool\u003E(\u0022AsgManager:EnableStop\u0022) }\r\n                    ];",
+              "protected": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Controllers\\AsgManagerController.cs",
+            "snippet": "claimAccounts =\r\n                    [\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = asgAccounts, EnableReboot = _configuration.GetValue\u003Cbool\u003E(\u0022AsgManager:EnableReboot\u0022) },\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = asgAccounts, EnableStop = _configuration.GetValue\u003Cbool\u003E(\u0022AsgManager:EnableStop\u0022) }\r\n                    ];",
+            "protectedSnippet": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)",
+            "label": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)",
+            "properties": {
+              "CharCount": "6669"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/extensions/10.0/dynamically-accessed-members-configuration.md",
+                "isCustom": false
+              }
+            ],
+            "line": 52,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "6bea0121-6d62-48a5-9c20-9b974229b204",
+          "ruleId": "Api.0001",
+          "description": "Breaking change: DynamicallyAccessedMembers annotation removed from trim-unsafe configuration APIs ",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var clientAccountManagementClaim = _configuration.GetValue\u003Cstring\u003E(\u0022OidcAuth:ClientAccountManagementClaim\u0022);",
+              "protected": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Controllers\\AsgManagerController.cs",
+            "snippet": "var clientAccountManagementClaim = _configuration.GetValue\u003Cstring\u003E(\u0022OidcAuth:ClientAccountManagementClaim\u0022);",
+            "protectedSnippet": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)",
+            "label": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)",
+            "properties": {
+              "CharCount": "6669"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/extensions/10.0/dynamically-accessed-members-configuration.md",
+                "isCustom": false
+              }
+            ],
+            "line": 34,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "9265e6f3-24dc-4bb6-9d7b-6278e7d98f28",
+          "ruleId": "Api.0001",
+          "description": "Breaking change: DynamicallyAccessedMembers annotation removed from trim-unsafe configuration APIs ",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "claimAccounts = new List\u003CClaimValueAccount\u003E\r\n                    {\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = rdsAccounts, EnableReboot = _configuration.GetValue\u003Cbool\u003E(\u0022RdsManager:EnableReboot\u0022) },\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = rdsAccounts, EnableStop = _configuration.GetValue\u003Cbool\u003E(\u0022RdsManager:EnableStop\u0022) }\r\n                    };",
+              "protected": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Controllers\\RdsManagerController.cs",
+            "snippet": "claimAccounts = new List\u003CClaimValueAccount\u003E\r\n                    {\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = rdsAccounts, EnableReboot = _configuration.GetValue\u003Cbool\u003E(\u0022RdsManager:EnableReboot\u0022) },\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = rdsAccounts, EnableStop = _configuration.GetValue\u003Cbool\u003E(\u0022RdsManager:EnableStop\u0022) }\r\n                    };",
+            "protectedSnippet": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)",
+            "label": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)",
+            "properties": {
+              "CharCount": "7945"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/extensions/10.0/dynamically-accessed-members-configuration.md",
+                "isCustom": false
+              }
+            ],
+            "line": 56,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "d3df4e14-f449-4bbd-94a9-273eede04e55",
+          "ruleId": "Api.0001",
+          "description": "Breaking change: DynamicallyAccessedMembers annotation removed from trim-unsafe configuration APIs ",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "claimAccounts = new List\u003CClaimValueAccount\u003E\r\n                    {\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = rdsAccounts, EnableReboot = _configuration.GetValue\u003Cbool\u003E(\u0022RdsManager:EnableReboot\u0022) },\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = rdsAccounts, EnableStop = _configuration.GetValue\u003Cbool\u003E(\u0022RdsManager:EnableStop\u0022) }\r\n                    };",
+              "protected": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Controllers\\RdsManagerController.cs",
+            "snippet": "claimAccounts = new List\u003CClaimValueAccount\u003E\r\n                    {\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = rdsAccounts, EnableReboot = _configuration.GetValue\u003Cbool\u003E(\u0022RdsManager:EnableReboot\u0022) },\r\n                        new ClaimValueAccount { Value = \u0022NoClaims\u0022, Accounts = rdsAccounts, EnableStop = _configuration.GetValue\u003Cbool\u003E(\u0022RdsManager:EnableStop\u0022) }\r\n                    };",
+            "protectedSnippet": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)",
+            "label": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)",
+            "properties": {
+              "CharCount": "7945"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/extensions/10.0/dynamically-accessed-members-configuration.md",
+                "isCustom": false
+              }
+            ],
+            "line": 56,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "63b62c74-e89e-4a31-82fe-59e5bd7266b1",
+          "ruleId": "Api.0001",
+          "description": "Breaking change: DynamicallyAccessedMembers annotation removed from trim-unsafe configuration APIs ",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var clientAccountManagementClaim = _configuration.GetValue\u003Cstring\u003E(\u0022OidcAuth:ClientAccountManagementClaim\u0022);",
+              "protected": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Controllers\\RdsManagerController.cs",
+            "snippet": "var clientAccountManagementClaim = _configuration.GetValue\u003Cstring\u003E(\u0022OidcAuth:ClientAccountManagementClaim\u0022);",
+            "protectedSnippet": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)",
+            "label": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.GetValue\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration,System.String)",
+            "properties": {
+              "CharCount": "7945"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/extensions/10.0/dynamically-accessed-members-configuration.md",
+                "isCustom": false
+              }
+            ],
+            "line": 38,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "4adbcd56-c722-4f1d-a966-d83e2670ba18",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.TokenValidationParameters = new TokenValidationParameters\r\n                    {\r\n                        NameClaimType = \u0022name\u0022,\r\n                        RoleClaimType = \u0022userrole\u0022,\r\n                        ValidateIssuer = true\r\n                    };",
+              "protected": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.TokenValidationParameters"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Startup.cs",
+            "snippet": "options.TokenValidationParameters = new TokenValidationParameters\r\n                    {\r\n                        NameClaimType = \u0022name\u0022,\r\n                        RoleClaimType = \u0022userrole\u0022,\r\n                        ValidateIssuer = true\r\n                    };",
+            "protectedSnippet": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.TokenValidationParameters",
+            "label": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.TokenValidationParameters",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "6373"
+            },
+            "line": 78,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "c7aa58c1-dc05-41c2-991e-f2dba41b7390",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.Scope.Add(scope);",
+              "protected": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.Scope"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Startup.cs",
+            "snippet": "options.Scope.Add(scope);",
+            "protectedSnippet": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.Scope",
+            "label": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.Scope",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "6373"
+            },
+            "line": 75,
+            "column": 24
+          }
+        },
+        {
+          "incidentId": "965ff16b-f637-4602-92be-6f297c5bbc6b",
+          "ruleId": "Api.0001",
+          "description": "Breaking change: DynamicallyAccessedMembers annotation removed from trim-unsafe configuration APIs ",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "foreach (string scope in Configuration.GetSection(\u0022OidcAuth:ClientScopes\u0022).Get\u003CList\u003Cstring\u003E\u003E())\r\n                    {\r\n                        options.Scope.Add(scope);\r\n                    }",
+              "protected": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.Get\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration)"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Startup.cs",
+            "snippet": "foreach (string scope in Configuration.GetSection(\u0022OidcAuth:ClientScopes\u0022).Get\u003CList\u003Cstring\u003E\u003E())\r\n                    {\r\n                        options.Scope.Add(scope);\r\n                    }",
+            "protectedSnippet": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.Get\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration)",
+            "label": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.Get\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration)",
+            "properties": {
+              "CharCount": "6373"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/extensions/10.0/dynamically-accessed-members-configuration.md",
+                "isCustom": false
+              }
+            ],
+            "line": 73,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "b4d8af72-64e9-4df8-bcb2-3d403c9baf83",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.GetClaimsFromUserInfoEndpoint = true;",
+              "protected": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.GetClaimsFromUserInfoEndpoint"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Startup.cs",
+            "snippet": "options.GetClaimsFromUserInfoEndpoint = true;",
+            "protectedSnippet": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.GetClaimsFromUserInfoEndpoint",
+            "label": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.GetClaimsFromUserInfoEndpoint",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "6373"
+            },
+            "line": 72,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "e7702adc-38fa-4c05-aaf7-f9353d5ab7dc",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.ResponseType = OpenIdConnectResponseType.Code;",
+              "protected": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.ResponseType"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Startup.cs",
+            "snippet": "options.ResponseType = OpenIdConnectResponseType.Code;",
+            "protectedSnippet": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.ResponseType",
+            "label": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.ResponseType",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "6373"
+            },
+            "line": 71,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "cca8fccc-35e9-438f-878f-6c0a065a24f3",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.ClientSecret = Configuration[\u0022OidcAuth:ClientSecret\u0022];",
+              "protected": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.ClientSecret"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Startup.cs",
+            "snippet": "options.ClientSecret = Configuration[\u0022OidcAuth:ClientSecret\u0022];",
+            "protectedSnippet": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.ClientSecret",
+            "label": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.ClientSecret",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "6373"
+            },
+            "line": 70,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "fa1380a8-412e-47e3-9273-b0aeb2fa94c1",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.ClientId = Configuration[\u0022OidcAuth:ClientId\u0022];",
+              "protected": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.ClientId"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Startup.cs",
+            "snippet": "options.ClientId = Configuration[\u0022OidcAuth:ClientId\u0022];",
+            "protectedSnippet": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.ClientId",
+            "label": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.ClientId",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "6373"
+            },
+            "line": 69,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "1537699e-8ea7-4527-92b8-25cde0ef310e",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.RequireHttpsMetadata = true;",
+              "protected": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.RequireHttpsMetadata"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Startup.cs",
+            "snippet": "options.RequireHttpsMetadata = true;",
+            "protectedSnippet": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.RequireHttpsMetadata",
+            "label": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.RequireHttpsMetadata",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "6373"
+            },
+            "line": 68,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "8efc134f-883b-45e3-8278-3d86168fae11",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.Authority = oidcDomain;",
+              "protected": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.Authority"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Startup.cs",
+            "snippet": "options.Authority = oidcDomain;",
+            "protectedSnippet": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.Authority",
+            "label": "P:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions.Authority",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "6373"
+            },
+            "line": 67,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "3cc8efec-a23a-4f6e-88ca-b54a798f41eb",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.DefaultChallengeScheme = OpenIdConnectDefaults.AuthenticationScheme;",
+              "protected": "T:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectDefaults"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Startup.cs",
+            "snippet": "options.DefaultChallengeScheme = OpenIdConnectDefaults.AuthenticationScheme;",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectDefaults",
+            "label": "T:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectDefaults",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "6373"
+            },
+            "line": 40,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "71fc6c9c-6433-4782-94aa-f2b5d3f80af5",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.DefaultChallengeScheme = OpenIdConnectDefaults.AuthenticationScheme;",
+              "protected": "F:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectDefaults.AuthenticationScheme"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Startup.cs",
+            "snippet": "options.DefaultChallengeScheme = OpenIdConnectDefaults.AuthenticationScheme;",
+            "protectedSnippet": "F:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectDefaults.AuthenticationScheme",
+            "label": "F:Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectDefaults.AuthenticationScheme",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "6373"
+            },
+            "line": 40,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "aeac1b5e-2ccd-4f79-93c1-df8328d82a8e",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "services.AddAuthentication(options =\u003E\r\n                {\r\n                    options.DefaultScheme = CookieAuthenticationDefaults.AuthenticationScheme;\r\n                    options.DefaultChallengeScheme = OpenIdConnectDefaults.AuthenticationScheme;\r\n                })\r\n                .AddCookie(options =\u003E\r\n                {\r\n                    options.Events.OnSigningIn = async context =\u003E\r\n                    {\r\n                        var claimsIdentity = (ClaimsIdentity)context.Principal.Identity;\r\n                        var claimsToKeep = new List\u003Cstring\u003E { \u0022name\u0022, \u0022userrole\u0022, \u0022preferred_username\u0022 };\r\n                        if (!string.IsNullOrEmpty(accountClaim))\r\n                        {\r\n                            claimsToKeep.Add(accountClaim);\r\n                        }\r\n                        var claimsToRemove = claimsIdentity.Claims\r\n                            .Where(claim =\u003E !claimsToKeep.Contains(claim.Type))\r\n                            .ToList();\r\n\r\n                        foreach (var claim in claimsToRemove)\r\n                        {\r\n                            claimsIdentity.RemoveClaim(claim);\r\n                        }\r\n\r\n                        await Task.CompletedTask;\r\n                    };\r\n                })\r\n                .AddOpenIdConnect(options =\u003E\r\n                {\r\n                    options.SignInScheme = CookieAuthenticationDefaults.AuthenticationScheme;\r\n                    options.Authority = oidcDomain;\r\n                    options.RequireHttpsMetadata = true;\r\n                    options.ClientId = Configuration[\u0022OidcAuth:ClientId\u0022];\r\n                    options.ClientSecret = Configuration[\u0022OidcAuth:ClientSecret\u0022];\r\n                    options.ResponseType = OpenIdConnectResponseType.Code;\r\n                    options.GetClaimsFromUserInfoEndpoint = true;\r\n                    foreach (string scope in Configuration.GetSection(\u0022OidcAuth:ClientScopes\u0022).Get\u003CList\u003Cstring\u003E\u003E())\r\n                    {\r\n                        options.Scope.Add(scope);\r\n                    }\r\n                    options.SaveTokens = true;\r\n                    options.TokenValidationParameters = new TokenValidationParameters\r\n                    {\r\n                        NameClaimType = \u0022name\u0022,\r\n                        RoleClaimType = \u0022userrole\u0022,\r\n                        ValidateIssuer = true\r\n                    };\r\n                });",
+              "protected": "T:Microsoft.Extensions.DependencyInjection.OpenIdConnectExtensions"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Startup.cs",
+            "snippet": "services.AddAuthentication(options =\u003E\r\n                {\r\n                    options.DefaultScheme = CookieAuthenticationDefaults.AuthenticationScheme;\r\n                    options.DefaultChallengeScheme = OpenIdConnectDefaults.AuthenticationScheme;\r\n                })\r\n                .AddCookie(options =\u003E\r\n                {\r\n                    options.Events.OnSigningIn = async context =\u003E\r\n                    {\r\n                        var claimsIdentity = (ClaimsIdentity)context.Principal.Identity;\r\n                        var claimsToKeep = new List\u003Cstring\u003E { \u0022name\u0022, \u0022userrole\u0022, \u0022preferred_username\u0022 };\r\n                        if (!string.IsNullOrEmpty(accountClaim))\r\n                        {\r\n                            claimsToKeep.Add(accountClaim);\r\n                        }\r\n                        var claimsToRemove = claimsIdentity.Claims\r\n                            .Where(claim =\u003E !claimsToKeep.Contains(claim.Type))\r\n                            .ToList();\r\n\r\n                        foreach (var claim in claimsToRemove)\r\n                        {\r\n                            claimsIdentity.RemoveClaim(claim);\r\n                        }\r\n\r\n                        await Task.CompletedTask;\r\n                    };\r\n                })\r\n                .AddOpenIdConnect(options =\u003E\r\n                {\r\n                    options.SignInScheme = CookieAuthenticationDefaults.AuthenticationScheme;\r\n                    options.Authority = oidcDomain;\r\n                    options.RequireHttpsMetadata = true;\r\n                    options.ClientId = Configuration[\u0022OidcAuth:ClientId\u0022];\r\n                    options.ClientSecret = Configuration[\u0022OidcAuth:ClientSecret\u0022];\r\n                    options.ResponseType = OpenIdConnectResponseType.Code;\r\n                    options.GetClaimsFromUserInfoEndpoint = true;\r\n                    foreach (string scope in Configuration.GetSection(\u0022OidcAuth:ClientScopes\u0022).Get\u003CList\u003Cstring\u003E\u003E())\r\n                    {\r\n                        options.Scope.Add(scope);\r\n                    }\r\n                    options.SaveTokens = true;\r\n                    options.TokenValidationParameters = new TokenValidationParameters\r\n                    {\r\n                        NameClaimType = \u0022name\u0022,\r\n                        RoleClaimType = \u0022userrole\u0022,\r\n                        ValidateIssuer = true\r\n                    };\r\n                });",
+            "protectedSnippet": "T:Microsoft.Extensions.DependencyInjection.OpenIdConnectExtensions",
+            "label": "T:Microsoft.Extensions.DependencyInjection.OpenIdConnectExtensions",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "6373"
+            },
+            "line": 37,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "18a58153-bd83-4816-8154-af5be64b8102",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.OpenIdConnect, 8.0.6",
+          "projectPath": "Ec2Manager\\Ec2Manager.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "services.AddAuthentication(options =\u003E\r\n                {\r\n                    options.DefaultScheme = CookieAuthenticationDefaults.AuthenticationScheme;\r\n                    options.DefaultChallengeScheme = OpenIdConnectDefaults.AuthenticationScheme;\r\n                })\r\n                .AddCookie(options =\u003E\r\n                {\r\n                    options.Events.OnSigningIn = async context =\u003E\r\n                    {\r\n                        var claimsIdentity = (ClaimsIdentity)context.Principal.Identity;\r\n                        var claimsToKeep = new List\u003Cstring\u003E { \u0022name\u0022, \u0022userrole\u0022, \u0022preferred_username\u0022 };\r\n                        if (!string.IsNullOrEmpty(accountClaim))\r\n                        {\r\n                            claimsToKeep.Add(accountClaim);\r\n                        }\r\n                        var claimsToRemove = claimsIdentity.Claims\r\n                            .Where(claim =\u003E !claimsToKeep.Contains(claim.Type))\r\n                            .ToList();\r\n\r\n                        foreach (var claim in claimsToRemove)\r\n                        {\r\n                            claimsIdentity.RemoveClaim(claim);\r\n                        }\r\n\r\n                        await Task.CompletedTask;\r\n                    };\r\n                })\r\n                .AddOpenIdConnect(options =\u003E\r\n                {\r\n                    options.SignInScheme = CookieAuthenticationDefaults.AuthenticationScheme;\r\n                    options.Authority = oidcDomain;\r\n                    options.RequireHttpsMetadata = true;\r\n                    options.ClientId = Configuration[\u0022OidcAuth:ClientId\u0022];\r\n                    options.ClientSecret = Configuration[\u0022OidcAuth:ClientSecret\u0022];\r\n                    options.ResponseType = OpenIdConnectResponseType.Code;\r\n                    options.GetClaimsFromUserInfoEndpoint = true;\r\n                    foreach (string scope in Configuration.GetSection(\u0022OidcAuth:ClientScopes\u0022).Get\u003CList\u003Cstring\u003E\u003E())\r\n                    {\r\n                        options.Scope.Add(scope);\r\n                    }\r\n                    options.SaveTokens = true;\r\n                    options.TokenValidationParameters = new TokenValidationParameters\r\n                    {\r\n                        NameClaimType = \u0022name\u0022,\r\n                        RoleClaimType = \u0022userrole\u0022,\r\n                        ValidateIssuer = true\r\n                    };\r\n                });",
+              "protected": "M:Microsoft.Extensions.DependencyInjection.OpenIdConnectExtensions.AddOpenIdConnect(Microsoft.AspNetCore.Authentication.AuthenticationBuilder,System.Action{Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions})"
+            },
+            "kind": "File",
+            "path": "Ec2Manager\\Startup.cs",
+            "snippet": "services.AddAuthentication(options =\u003E\r\n                {\r\n                    options.DefaultScheme = CookieAuthenticationDefaults.AuthenticationScheme;\r\n                    options.DefaultChallengeScheme = OpenIdConnectDefaults.AuthenticationScheme;\r\n                })\r\n                .AddCookie(options =\u003E\r\n                {\r\n                    options.Events.OnSigningIn = async context =\u003E\r\n                    {\r\n                        var claimsIdentity = (ClaimsIdentity)context.Principal.Identity;\r\n                        var claimsToKeep = new List\u003Cstring\u003E { \u0022name\u0022, \u0022userrole\u0022, \u0022preferred_username\u0022 };\r\n                        if (!string.IsNullOrEmpty(accountClaim))\r\n                        {\r\n                            claimsToKeep.Add(accountClaim);\r\n                        }\r\n                        var claimsToRemove = claimsIdentity.Claims\r\n                            .Where(claim =\u003E !claimsToKeep.Contains(claim.Type))\r\n                            .ToList();\r\n\r\n                        foreach (var claim in claimsToRemove)\r\n                        {\r\n                            claimsIdentity.RemoveClaim(claim);\r\n                        }\r\n\r\n                        await Task.CompletedTask;\r\n                    };\r\n                })\r\n                .AddOpenIdConnect(options =\u003E\r\n                {\r\n                    options.SignInScheme = CookieAuthenticationDefaults.AuthenticationScheme;\r\n                    options.Authority = oidcDomain;\r\n                    options.RequireHttpsMetadata = true;\r\n                    options.ClientId = Configuration[\u0022OidcAuth:ClientId\u0022];\r\n                    options.ClientSecret = Configuration[\u0022OidcAuth:ClientSecret\u0022];\r\n                    options.ResponseType = OpenIdConnectResponseType.Code;\r\n                    options.GetClaimsFromUserInfoEndpoint = true;\r\n                    foreach (string scope in Configuration.GetSection(\u0022OidcAuth:ClientScopes\u0022).Get\u003CList\u003Cstring\u003E\u003E())\r\n                    {\r\n                        options.Scope.Add(scope);\r\n                    }\r\n                    options.SaveTokens = true;\r\n                    options.TokenValidationParameters = new TokenValidationParameters\r\n                    {\r\n                        NameClaimType = \u0022name\u0022,\r\n                        RoleClaimType = \u0022userrole\u0022,\r\n                        ValidateIssuer = true\r\n                    };\r\n                });",
+            "protectedSnippet": "M:Microsoft.Extensions.DependencyInjection.OpenIdConnectExtensions.AddOpenIdConnect(Microsoft.AspNetCore.Authentication.AuthenticationBuilder,System.Action{Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions})",
+            "label": "M:Microsoft.Extensions.DependencyInjection.OpenIdConnectExtensions.AddOpenIdConnect(Microsoft.AspNetCore.Authentication.AuthenticationBuilder,System.Action{Microsoft.AspNetCore.Authentication.OpenIdConnect.OpenIdConnectOptions})",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "6373"
+            },
+            "line": 37,
+            "column": 16
+          }
+        }
+      ],
+      "features": []
+    }
+  ],
+  "rules": {
+    "NuGet.0002": {
+      "id": "NuGet.0002",
+      "isFeature": false,
+      "description": "NuGet package upgrade is recommended for selected target framework.\n\nStandard .NET packages are recommended to have versions matching version of .NET that project targets.\n\nSome other packages also are known to work better for selected target frameworks.",
+      "label": "NuGet package upgrade is recommended",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262530",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0004": {
+      "id": "NuGet.0004",
+      "isFeature": false,
+      "description": "NuGet package contains security vulnerabilities.\n\nPackage needs to be upgraded to a newer version that addresses known security vulnerabilities.",
+      "label": "NuGet package contains security vulnerability",
+      "severity": "Optional",
+      "effort": 1
+    },
+    "Project.0002": {
+      "id": "Project.0002",
+      "isFeature": false,
+      "description": "Project\u0027s target framework(s) needs to be changed to the new target framework that you selected for this upgrade.\n\nDuring upgrade target framework will be adjusted to corresponding platform when applicable. In some cases project would result in multiple target frameworks after the upgrade if it was using features that now have their own platforms in modern .NET frameworks (windows, iOS, Android etc).",
+      "label": "Project\u0027s target framework(s) needs to be changed",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Overview of porting from .NET Framework to .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        },
+        {
+          "title": ".NET project SDKs",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265226",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0001": {
+      "id": "Api.0001",
+      "isFeature": false,
+      "description": "API is binary incompatible for selected .NET version: affects existing binaries, often requiring recompilation, because the API has changed in a way that prevents older binaries from loading or executing.",
+      "label": "Binary incompatible for selected .NET version",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Breaking changes in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0002": {
+      "id": "Api.0002",
+      "isFeature": false,
+      "description": "API is source incompatible for selected .NET version: requires code changes to compile successfully when targeting a new version, such as removing obsolete APIs or changing method signatures.",
+      "label": "Source incompatible for selected .NET version",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Breaking changes in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    }
+  }
+}

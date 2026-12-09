@@ -1,0 +1,16 @@
+# 01-upgrade-ec2manager: Upgrade Ec2Manager to .NET 10
+
+Upgrade the `Ec2Manager` ASP.NET Core project from net8.0 to net10.0. Update the framework-aligned packages identified by the assessment (`Microsoft.AspNetCore.Authentication.OpenIdConnect` to 10.0.16, `Microsoft.Extensions.Logging.Debug` to 10.0.16, and `Microsoft.VisualStudio.Web.CodeGeneration.Design` to 10.0.3) and update `Microsoft.Identity.Web` from 3.8.3 to 4.18.0 to address the reported security vulnerability. Resolve the 26 framework/API compatibility findings inline, including the configuration binder and OpenID Connect usages.
+
+The project already uses `ILogger<T>` in its controllers and error handler, with the log4net provider configured in `Startup`. Keep the existing debug and rolling-file outputs while ensuring the provider remains compatible with net10.0; `Workers/Logger.cs` has no call sites in the repository. Verify the installed .NET SDK and repository framework configuration as part of this atomic upgrade.
+
+## Scope Inventory
+
+- **Project**: `Ec2Manager/Ec2Manager.csproj` is the only project in the solution; it is SDK-style (`Microsoft.NET.Sdk.Web`), targets net8.0, has no project references, and defines `TargetFramework` directly in the project file.
+- **Package management**: Standard `PackageReference` entries are defined in the project file. `get_project_dependencies` found no CPM or imported project targets; no `Directory.Build.props`, `Directory.Packages.props`, or `global.json` was found.
+- **Package actions**: Upgrade OpenIdConnect 8.0.15 to 10.0.16, Web.CodeGeneration.Design 8.0.7 to 10.0.3, Microsoft.Identity.Web 3.8.3 to 4.18.0, and the log4net logging provider 8.0.0 to 10.0.0. Remove the unnecessary Microsoft.Extensions.Logging.Debug direct reference (NU1510). Restore the code-generation dependency versions of NuGet.Packaging and NuGet.Protocol from vulnerable 6.12.1 to patched 6.12.5; `dotnet nuget why` traced both to Web.CodeGeneration.Design 10.0.3.
+- **API findings**: The assessment reports 14 binary-incompatible and 12 source-incompatible API findings. Configuration binder findings affect controller and worker files; OpenIdConnect findings are in `Startup.cs` around authentication registration and option configuration. The assessment's per-file issue details should be consulted while fixing them.
+- **Logging**: Controllers and `Handlers/ErrorHandler.cs` already use `ILogger<T>`. `Startup.Configure` registers the provider; `log4net.config` configures debug and rolling-file appenders and is copied to output. The provider 10.0.0 package targets net10.0 and requests log4net 3.3.0, avoiding vulnerable 2.0.15 while retaining configured outputs. `Workers/Logger.cs` has no repository call sites.
+- **Validation baseline**: The installed SDK supports net10.0 and the unmodified project builds successfully. No test source files matched the repository test-file search; re-check available tests during final validation.
+
+**Done when**: Ec2Manager targets net10.0; the assessed package updates and patched transitive NuGet packages are applied; the redundant debug logging reference is removed; the known package audit warnings are cleared; the existing ILogger/log4net logging outputs remain configured; and all flagged API incompatibilities compile successfully.
